@@ -1,0 +1,39 @@
+# OpenAI Configuration for Research Pipeline
+# This file defines how the skill should be used with OpenAI models
+
+version: "1.0"
+
+triggers:
+  - "research"
+  - "investigate"
+  - "find information about"
+  - "what's the latest on"
+  - "summarize findings"
+  - "deep dive"
+  - "analysis of"
+  - "web search"
+  - "look up"
+  - "find out about"
+  - "thorough research"
+  - "systematic research"
+  - "knowledge synthesis"
+
+capabilities:
+  - web_search
+  - web_fetch
+  - content_analysis
+  - summarization
+  - knowledge_base_building
+  - source_evaluation
+
+models:
+  default: "gpt-4"
+  fast: "gpt-4o-mini"
+  analysis: "gpt-4o"
+
+configuration:
+  timeout: 60
+  max_retries: 2
+  cache_search_results: true
+  max_sources: 20
+  synthesis_depth: "comprehensive"
